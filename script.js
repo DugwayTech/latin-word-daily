@@ -7,15 +7,26 @@ const translationElement = document.getElementById("translation");
 
 fetch("words.json");
 
-const firstWord = words[0];
+//const firstWord = words[0];
 
-wordElement.textContent = firstWord.word;
-pronounceElement.textContent = firstWord.pronounce;
-meaningElement.textContent = firstWord.meaning;
-exampleElement.textContent = firstWord.example;
-translationElement.textContent = firstWord.translation;
+//wordElement.textContent = firstWord.word;
+//pronounceElement.textContent = firstWord.pronounce;
+//meaningElement.textContent = firstWord.meaning;
+//exampleElement.textContent = firstWord.example;
+//translationElement.textContent = firstWord.translation;
 
 console.log("JavaScript is running");
 
+fetch("words.json")
+    .then(response => response.json())
+    .then(words => {
 
+        const firstWord = words[0];
+
+        wordElement.textContent = firstWord.word;
+        pronounceElement.textContent = firstWord.pronounce;
+        meaningElement.textContent = firstWord.meaning;
+        exampleElement.textContent = firstWord.example;
+        translationElement.textContent = firstWord.translation;
+    });
 
