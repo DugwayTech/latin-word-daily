@@ -5,28 +5,27 @@ const meaningElement = document.getElementById("meaning");
 const exampleElement = document.getElementById("example");
 const translationElement = document.getElementById("translation");
 
-fetch("words.json");
-
-//const firstWord = words[0];
-
-//wordElement.textContent = firstWord.word;
-//pronounceElement.textContent = firstWord.pronounce;
-//meaningElement.textContent = firstWord.meaning;
-//exampleElement.textContent = firstWord.example;
-//translationElement.textContent = firstWord.translation;
-
 console.log("JavaScript is running");
 
 fetch("words.json")
     .then(response => response.json())
     .then(words => {
 
-        const firstWord = words[0];
+        const today = new Date();
 
-        wordElement.textContent = firstWord.word;
-        pronounceElement.textContent = firstWord.pronounce;
-        meaningElement.textContent = firstWord.meaning;
-        exampleElement.textContent = firstWord.example;
-        translationElement.textContent = firstWord.translation;
+        const dayNumber = today.getDate();
+
+        const wordIndex = dayNumber % words.length;
+
+        const currentWord = words[wordIndex];
+
+        wordElement.textContent = currentWord.word;
+        pronounceElement.textContent = currentWord.pronounce;
+        meaningElement.textContent = currentWord.meaning;
+        exampleElement.textContent = currentWord.example;
+        translationElement.textContent = currentWord.translation;
+        
+        console.log(wordIndex);
+
     });
 
