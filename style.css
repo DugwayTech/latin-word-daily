@@ -52,3 +52,15 @@ body {
 .latin-word__example {
     font-style: italic;
 }
+
+h1 {
+    text-align: center;
+}
+
+.daily-date {
+    text-align: center;
+    font-size: 1.125rem;
+    font-style: italic;
+    color: rgb(var(--color-burgundy));
+    margin: 0 0 2rem;
+}
