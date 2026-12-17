@@ -4,6 +4,7 @@ const pronounceElement = document.getElementById("pronounce");
 const meaningElement = document.getElementById("meaning");
 const exampleElement = document.getElementById("example");
 const translationElement = document.getElementById("translation");
+const dateElement = document.getElementById("current-date");
 
 
 fetch("words.json")
@@ -11,14 +12,15 @@ fetch("words.json")
     .then(words => {
 
         const today = new Date();
-        //You can use this to test by changing the day. 
-        // Remember to remove!
-        //const today = new Date(2026, 11, 26);
+        dateElement.textContent = today.toLocaleDateString("en-US", {
+            weekday: "long",
+            year: "numeric",
+            month: "long",
+            day: "numeric"
+        });
 
         const startDate = new Date(2026, 11, 25);
 
-        //Log remove after program is complete
-        //console.log(startDate);
 
         const todayUTC = Date.UTC(
             today.getFullYear(),
@@ -32,8 +34,6 @@ fetch("words.json")
             (todayUTC - startUTC) / 86400000
         );
 
-        //Log remove after program is complete
-        //console.log(daysPassed);
 
         const dayNumber = today.getDate();
 
@@ -47,8 +47,6 @@ fetch("words.json")
         exampleElement.textContent = currentWord.example;
         translationElement.textContent = currentWord.translation;
 
-        //Log remove after program is complete
-        //console.log(wordIndex);
 
     });
 
