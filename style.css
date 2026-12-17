@@ -1,0 +1,54 @@
+
+:root {
+    /*Colors*/
+    --color-creme: 245, 240 230;
+    --color-ivory: 250, 245, 232;
+    --color-parchment: 255, 253, 248;
+    --color-charcoal: 44, 41, 38;
+    --color-burgundy: 112, 38, 50;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: rgb(var(--color-ivory));
+    color: rgb(var(--color-charcoal));
+    font-family: Georgia, serif;
+}
+
+.latin-word {
+    width: 100%;
+    max-width: 500px;
+    padding: 2rem;
+    margin: 2rem auto;
+    background-color: rgb(var(--color-ivory));
+    border: 1px solid rgb(var(--color-burgundy));
+    box-sizing: border-box;
+}
+
+.latin-word__title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: rgb(var(--color-burgurdy));
+    text-align: center;
+    margin: 0 0 1.5rem;
+}
+
+.latin-word__row {
+    margin-bottom: 1rem;
+}
+
+.latin-word__label {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.latin-word__value {
+    font-weight: 400;
+}
+
+.latin-word__example {
+    font-style: italic;
+}
