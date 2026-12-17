@@ -18,7 +18,7 @@ fetch("words.json")
         const startDate = new Date(2026, 11, 25);
 
         //Log remove after program is complete
-        console.log(startDate);
+        //console.log(startDate);
 
         const todayUTC = Date.UTC(
             today.getFullYear(),
@@ -33,7 +33,7 @@ fetch("words.json")
         );
 
         //Log remove after program is complete
-        console.log(daysPassed);
+        //console.log(daysPassed);
 
         const dayNumber = today.getDate();
 
@@ -48,7 +48,7 @@ fetch("words.json")
         translationElement.textContent = currentWord.translation;
 
         //Log remove after program is complete
-        console.log(wordIndex);
+        //console.log(wordIndex);
 
     });
 
