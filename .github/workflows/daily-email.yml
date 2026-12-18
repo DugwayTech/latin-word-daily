@@ -1,0 +1,24 @@
+name: Latin Word Daily Email
+
+on:
+    workflow_dispatch:
+
+jobs:
+    send-email:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Download repository
+              uses: actions/checkout@v6
+
+            - name: Set up Python
+              uses: actions/setup-python@v6
+              with:
+                python-version: "3.13"
+
+            - name: Send Latin Word Daily Email
+              env:
+                GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+                RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+                GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+              run: python send_email.py

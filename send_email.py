@@ -35,6 +35,10 @@ English Translation: {current_word['translation']}
 
 message.set_content(body)
 
+with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+    server.login(sender_email, gmail_password)
+    server.send_message(message)
+
 print(message.get_content())
 
 print(message["Subject"])
