@@ -27,7 +27,7 @@ recipient_email = os.environ.get("RECIPIENT_EMAIL")
 gmail_password = os.environ.get("GMAIL_APP_PASSWORD")
 message = EmailMessage()
 message["Subject"] = "Your Latin Word of the Day Is Ready!"
-message["From"] = sender_email
+message["From"] = f"DugwayTech <{sender_email}>"
 message["To"] = recipient_email
 body = """Good Morning Hunny!
 
