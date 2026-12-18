@@ -2,6 +2,9 @@ name: Latin Word Daily Email
 
 on:
     workflow_dispatch:
+    schedule:
+        -cron: '0 7 * * *'
+         timezone: 'America/Denver'
 
 jobs:
     send-email:
