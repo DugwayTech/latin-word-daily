@@ -22,15 +22,21 @@ sender_email = os.environ.get("GMAIL_ADDRESS")
 recipient_email = os.environ.get("RECIPIENT_EMAIL")
 gmail_password = os.environ.get("GMAIL_APP_PASSWORD")
 message = EmailMessage()
-message["subject"] = f"Latin Word Daily: {current_word['word']}"
+message["subject"] = "Your Latin Word of the Day Is Ready!"
 message["From"] = sender_email
 message["To"] = recipient_email
-body = f"""
-Word: {current_word['word']}
-Pronunciation: {current_word['pronounce']}
-Meaning: {current_word['meaning']}
-Example: {current_word['example']}
-English Translation: {current_word['translation']}
+body = """Good Morning Hunny!
+
+Your Latin word of the day is waiting for you.
+
+Visit Latin Word Daily to discover today's word, pronunciation, meaning,
+and example sentence.
+
+https://dugwaytech.github.io/latin-word-daily/
+
+Have a wonderful day!
+
+Love you sweethaht!
 """
 
 message.set_content(body)
