@@ -47,6 +47,8 @@ fetch("words.json")
         exampleElement.textContent = currentWord.example;
         translationElement.textContent = currentWord.translation;
 
+        console.log(`Latin words completed: ${words.length} / 365`);
+
 
     });
 
