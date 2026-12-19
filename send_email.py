@@ -13,9 +13,10 @@ start_date = date(2026, 12, 25)
 
 days_passed = (today - start_date).days
 
-if days_passed < 0 and os.environ.get("GITHUB_EVENT_NAME") == "schedule" :
-    print("Christmas hasn't arrived. Skipping sceduled email.")
-    raise SystemExit(0)
+#Christmas SafeGuard - Won't run until Christmas Day
+# if days_passed < 0 and os.environ.get("GITHUB_EVENT_NAME") == "schedule" :
+#    print("Christmas hasn't arrived. Skipping sceduled email.")
+#    raise SystemExit(0)
 
 word_index = max(0, days_passed) % len(words)
 
