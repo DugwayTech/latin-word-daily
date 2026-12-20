@@ -4,20 +4,818 @@
         "pronounce": "FEH-leeks nah-TEE-vee-tahs",
         "meaning": "Merry Christmas",
         "example": "Opto tibi felicem Nativitatem",
-        "translation": "I wish you a Merry Christmas."
+        "translation": "I wish you a Merry Christmas. - Santa"
     },
     {
         "word": "Veritas",
-        "pronounce": "VEH-ree-tahs",
+        "pronounce": "WEH-ree-tahs",
         "meaning": "Truth",
         "example": "Magna est veritas.",
         "translation": "Truth is great."
     },
     {
         "word": "Pax",
-        "pronounce": "Pahks",
+        "pronounce": "PAHKS",
         "meaning": "Peace",
         "example": "Pax vobiscum",
         "translation": "Peace be with you."
+    },
+    {
+        "word": "Amor",
+        "pronounce": "AH-mor",
+        "meaning": "Love",
+        "example": "Amor omnia vincit",
+        "translation": "Love conquers all."
+    },
+    {
+        "word": "Aqua",
+        "pronounce": "AH-kwah",
+        "meaning": "Water",
+        "example": "Aqua frigida est.",
+        "translation": "The water is cold."
+    },
+    {
+        "word": "Lux",
+        "pronounce": "LOOKS",
+        "meaning": "Light",
+        "example": "Lux clara est.",
+        "translation": "The light is bright."
+    },
+    {
+        "word": "Vita",
+        "pronounce": "WEE-tah",
+        "meaning": "Life",
+        "example": "Vita brevis est.",
+        "translation": "Life is short."
+    },
+    {
+        "word": "Carpe diem",
+        "pronounce": "KAR-peh DEE-ehm",
+        "meaning": "Seize the day",
+        "example": "Carpe Diem, quam minimum credula postero.",
+        "translation": "Seize the day, trusting as little as possible in tomorrow. - Horace"
+    },
+    {
+        "word": "Terra",
+        "pronounce": "TEHR-rah",
+        "meaning": "Earth, land",
+        "example": "Terra Magna est.",
+        "translation": "The land is large."
+    },
+    {
+        "word": "Sol",
+        "pronounce": "SOHL",
+        "meaning": "Sun",
+        "example": "Sol lucet.",
+        "translation": "The sun shines."
+    },
+    {
+        "word": "Luna",
+        "pronounce": "LOO-nah",
+        "meaning": "Moon",
+        "example": "Luna clara est.",
+        "translation": "The moon is bright."
+    },
+    {
+        "word": "Tempus",
+        "pronounce": "TEHM-poos",
+        "meaning": "Time",
+        "example": "Tempus fugit.",
+        "translation": "Time flies."
+    },
+    {
+        "word": "Amicus",
+        "pronounce": "ah-MEE-koos",
+        "meaning": "Friend",
+        "example": "Amicus fidelis est.",
+        "translation": "The friend is faithful."
+    },
+    {
+        "word": "Domus",
+        "pronounce": "DOH-moos",
+        "meaning": "House, home",
+        "example": "Domus magna est.",
+        "translation": "The house is large."
+    },
+    {
+        "word": "Veni, vidi, vici",
+        "pronounce": "WEH-nee WEE-dee WEE-kee",
+        "meaning": "I can, I saw, I conquered",
+        "example": "Veni, vedi, vici.",
+        "translation": "I came, I saw, I conquered. - Julius Caesar"
+    },
+    {
+        "word": "Liber",
+        "pronounce": "LEE-behr",
+        "meaning": "Book",
+        "example": "Liber bonus est.",
+        "translation": "The book is good."
+    },
+    {
+        "word": "Via",
+        "pronounce": "WEE-ah",
+        "meaning": "Road, way",
+        "example": "Via longa est.",
+        "translation": "The road is long."
+    },
+    {
+        "word": "Mare",
+        "pronounce": "MAH-reh",
+        "meaning": "Sea",
+        "example": "Mare magnum est.",
+        "translation": "The sea is large."
+    },
+    {
+        "word": "Ignis",
+        "pronounce": "ING-nis",
+        "meaning": "Fire",
+        "example": "Ignis calidus est.",
+        "translation": "The fire is hot."
+    },
+    {
+        "word": "Stella",
+        "pronounce": "STEHL-lah",
+        "meaning": "Star",
+        "example": "Stella lucet.",
+        "translation": "The star shines."
+    },
+    {
+        "word": "Amo",
+        "pronounce": "AH-moh",
+        "meaning": "I love",
+        "example": "Patriam amo.",
+        "translation": "I love my country."
+    },
+    {
+        "word": "Iacta alea est",
+        "pronounce": "YAHK-tah AH-leh-ah ehst",
+        "meaning": "The die is cast",
+        "example": "Iacta alea est.",
+        "translation": "The die is cast. - Julius Caesar, as reported by Suetonius"
+    },
+    {
+        "word": "",
+        "pronounce": "",
+        "meaning": "",
+        "example": ".",
+        "translation": "."
+    },
+    {
+        "word": "Video",
+        "pronounce": "WEE-deh-oh",
+        "meaning": "I see",
+        "example": "Luman video.",
+        "translation": "I see the moon."
+    },
+    {
+        "word": "Audio",
+        "pronounce": "OW-dee-oh",
+        "meaning": "I hear",
+        "example": "Vocem audio.",
+        "translation": "I hear a voice."
+    },
+    {
+        "word": "Dico",
+        "pronounce": "DEE-koh",
+        "meaning": "I say, I speak",
+        "example": "Veritatem dico.",
+        "translation": "I speak the truth."
+    },
+    {
+        "word": "Venio",
+        "pronounce": "WEH-nee-oh",
+        "meaning": "I come",
+        "example": "Roman venio.",
+        "translation": "I come to Rome."
+    },
+    {
+        "word": "Habeo",
+        "pronounce": "HAH-beh-oh",
+        "meaning": "I have",
+        "example": "Librum habeo.",
+        "translation": "I have a book."
+    },
+    {
+        "word": "Festina lente",
+        "pronounce": "fehs-TEE-nah LEHN-teh",
+        "meaning": "Make haste slowly",
+        "example": "Festina lente.",
+        "translation": "Make haste slowly. - Traditional Latin rendering of a saying favored bt Augustus"
+    },
+    {
+        "word": "Porto",
+        "pronounce": "POR-toh",
+        "meaning": "I carry",
+        "example": "Aquam porto.",
+        "translation": "I carry water."
+    },
+    {
+        "word": "Scribo",
+        "pronounce": "SKREE-boh",
+        "meaning": "I write",
+        "example": "Epistulam scribo.",
+        "translation": "I write a letter."
+    },
+    {
+        "word": "Curro",
+        "pronounce": "KOOR-rah",
+        "meaning": "I run",
+        "example": "Per silvam curro.",
+        "translation": "I run through the forest."
+    },
+    {
+        "word": "Dormio",
+        "pronounce": "DOR-mee-oh",
+        "meaning": "I sleep",
+        "example": "Nocte dormio.",
+        "translation": "I sleep at night."
+    },
+    {
+        "word": "Bonus",
+        "pronounce": "BOH-noos",
+        "meaning": "Good",
+        "example": "Amicus bonus est.",
+        "translation": "The friend is good."
+    },
+    {
+        "word": "Malus",
+        "pronounce": "MAH-loos",
+        "meaning": "Bad, evil",
+        "example": "Vir maulus est.",
+        "translation": "The man is bad."
+    },
+    {
+        "word": "Memento mori",
+        "pronounce": "meh-MEHN-toh MOH-ree",
+        "meaning": "Remember that you must die",
+        "example": "Memento mori.",
+        "translation": "Remember that you must die. - Traditional Latin expression"
+    },
+    {
+        "word": "Pulcher",
+        "pronounce": "POOL-khehr",
+        "meaning": "Beautiful , handsome",
+        "example": "Hortus pulcher est.",
+        "translation": "The garden is beautiful."
+    },
+    {
+        "word": "Fortis",
+        "pronounce": "FOR-tis",
+        "meaning": "Brave, strong",
+        "example": "Miles fortis est.",
+        "translation": "The soldier is brave."
+    },
+    {
+        "word": "Laetus",
+        "pronounce": "LAI-toos",
+        "meaning": "Happy, joyful",
+        "example": "Puer laetus est.",
+        "translation": "The boy is happy."
+    },
+    {
+        "word": "Sapiens",
+        "pronounce": "SAH-pee-ehns",
+        "meaning": "Wise",
+        "example": "Senex sapiens est.",
+        "translation": "The old man is wise."
+    },
+    {
+        "word": "Magnus",
+        "pronounce": "MAHG-noos",
+        "meaning": "Great, large",
+        "example": "Fluvius magnus est.",
+        "translation": "The river is large."
+    },
+    {
+        "word": "Parvus",
+        "pronounce": "PAR-woos",
+        "meaning": "Small, little",
+        "example": "Canis parvus est.",
+        "translation": "The dog is small."
+    },
+    {
+        "word": "Per aspera ad astra",
+        "pronounce": "pehr AHS-peh-rah ahd AHS-trah",
+        "meaning": "Through hardships to the stars",
+        "example": "Per aspera ad astra.",
+        "translation": "Through hardships to the stars. - Traditional Latin motto"
+    },
+    {
+        "word": "Novus",
+        "pronounce": "NOH-woos",
+        "meaning": "New",
+        "example": "Liber novus est.",
+        "translation": "This book is new."
+    },
+    {
+        "word": "Antiquus",
+        "pronounce": "ahn-TEE-kwoos",
+        "meaning": "Ancient, old",
+        "example": "Templum antiquum est.",
+        "translation": "The temple is ancient."
+    },
+    {
+        "word": "Pater",
+        "pronounce": "PAH-tehr",
+        "meaning": "Father",
+        "example": "Pater filium amat.",
+        "translation": "The father loves his son."
+    },
+    {
+        "word": "Mater",
+        "pronounce": "MAH-tehr",
+        "meaning": "Mother",
+        "example": "Mater filiam amat.",
+        "translation": "The mother loves her daughter."
+    },
+    {
+        "word": "Filius",
+        "pronounce": "FEE-lee-oos",
+        "meaning": "Son",
+        "example": "Filius patrem videt.",
+        "translation": "The son sees his father."
+    },
+    {
+        "word": "Filia",
+        "pronounce": "FEE-lee-ah",
+        "meaning": "Daughter",
+        "example": "Filia matrem audit.",
+        "translation": "The daughter hears her mother."
+    },
+    {
+        "word": "Audentis fortuna iuvat",
+        "pronounce": "ow-DEHN-tees for-TOO-nah YOO-waht",
+        "meaning": "Fortune favors the bold",
+        "example": "Audentis fortuna iuvat.",
+        "translation": "Fortune favors the bold. - Virgil, Aeneid"
+    },
+    {
+        "word": "Puer",
+        "pronounce": "POO-ehr",
+        "meaning": "Boy, child",
+        "example": "Puer in horto currit.",
+        "translation": "The bot runs in the garden."
+    },
+    {
+        "word": "Panis",
+        "pronounce": "PAH-nis",
+        "meaning": "Bread",
+        "example": "Panis bonus est.",
+        "translation": "The bread is good."
+    },
+    {
+        "word": "Vinum",
+        "pronounce": "Wee-noom",
+        "meaning": "Wine",
+        "example": "Vinum in mensa est.",
+        "translation": "The wine is on the table."
+    },
+    {
+        "word": "Lac",
+        "pronounce": "LAHK",
+        "meaning": "Milk",
+        "example": "Puer lac bibit.",
+        "translation": "The boy drinks milk."
+    },
+    {
+        "word": "Malum",
+        "pronounce": "MAH-loom",
+        "meaning": "Apple",
+        "example": "Puella malum edit.",
+        "translation": "The girl eats an apple."
+    },
+    {
+        "word": "Cena",
+        "pronounce": "KEH-nah",
+        "meaning": "Dinner, main meal",
+        "example": "Familia cenam parat.",
+        "translation": "The family prepares dinner."
+    },
+    {
+        "word": "In vino veritas",
+        "pronounce": "een WEE-noh WEH-ree-tahs",
+        "meaning": "In wine, there is truth",
+        "example": "In vino veritas.",
+        "translation": "In wine, there is truth. - Ancient proverb discussed by Pliny the Elder"
+    },
+    {
+        "word": "Templum",
+        "pronounce": "TEHM-ploom",
+        "meaning": "Temple",
+        "example": "Templum antiquum est.",
+        "translation": "The temple is ancient."
+    },
+    {
+        "word": "Forum",
+        "pronounce": "FOH-room",
+        "meaning": "Marketplace, public square",
+        "example": "Forum magnum est.",
+        "translation": "The forum is large."
+    },
+    {
+        "word": "Hortus",
+        "pronounce": "HOR-toos",
+        "meaning": "Garden",
+        "example": "Flores in horto sunt.",
+        "translation": "Flowers are in the garden."
+    },
+    {
+        "word": "Urbs",
+        "pronounce": "OORBS",
+        "meaning": "City",
+        "example": "Roma urbs magna est.",
+        "translation": "Rome is a great city."
+    },
+    {
+        "word": "Porta",
+        "pronounce": "POR-tah",
+        "meaning": "Gate, entrance",
+        "example": "Porta aperta est.",
+        "translation": "The gate is open."
+    },
+    {
+        "word": "Canis",
+        "pronounce": "KAH-nis",
+        "meaning": "Dog",
+        "example": "Canis in horto currit.",
+        "translation": "The dog runs in the garden."
+    },
+    {
+        "word": "Mens sana in corpore sano",
+        "pronounce": "mehnss SAH-nah een KOR-poh-reh SAH-noh",
+        "meaning": "A healthy mind in a healthy body",
+        "example": "Orandum est ut sit mens sana in corpore sano.",
+        "translation": "One should pray for a healthy mind in a healthy body. - Juvenal"
+    },
+    {
+        "word": "Equus",
+        "pronounce": "EH-kwoos",
+        "meaning": "Horse",
+        "example": "Equus per campum currit.",
+        "translation": "The horse runs through the field."
+    },
+    {
+        "word": "Avis",
+        "pronounce": "AH-wis",
+        "meaning": "Bird",
+        "example": "Avis in caelo volat.",
+        "translation": "The bird flies in the sky."
+    },
+    {
+        "word": "Flos",
+        "pronounce": "FLOHS",
+        "meaning": "Flower",
+        "example": "Flos pulcher est.",
+        "translation": "The flower is beautiful."
+    },
+    {
+        "word": "Arbor",
+        "pronounce": "AR-bor",
+        "meaning": "Tree",
+        "example": "Arbor alta est.",
+        "translation": "The tree is tall."
+    },
+    {
+        "word": "Mons",
+        "pronounce": "MOHNS",
+        "meaning": "Mountains",
+        "example": "Mons altus est.",
+        "translation": "The mountain is tall."
+    },
+    {
+        "word": "Fluvius",
+        "pronounce": "FLOO-wee-oos",
+        "meaning": "River",
+        "example": "Fluvius per vallem fluit.",
+        "translation": "The river flows through the valley."
+    },
+    {
+        "word": "Omnia vincit amor",
+        "pronounce": "OHM-nee-ah WEEN-kit AH-mor",
+        "meaning": "Love conquers all",
+        "example": "Omnia vincit Amor: et nos cedamus Amori.",
+        "translation": "Love conquers all; let us too yield to Love. - Virgil"
+    },
+    {
+        "word": "Vallis",
+        "pronounce": "WAHL-lis",
+        "meaning": "Valley",
+        "example": "Vallis pulchra est.",
+        "translation": "The valley is beautiful."
+    },
+    {
+        "word": "Silva",
+        "pronounce": "SEEL-wah",
+        "meaning": "Forest, woodland",
+        "example": "In silva multae arbores sunt.",
+        "translation": "There are many trees in the forest."
+    },
+    {
+        "word": "Campus",
+        "pronounce": "KAHM-poos",
+        "meaning": "Field, plain",
+        "example": "Equus per campum currit.",
+        "translation": "The horse runs through the field."
+    },
+    {
+        "word": "caelum",
+        "pronounce": "KAI-loom",
+        "meaning": "Sky, heaven",
+        "example": "Caelum serenum est.",
+        "translation": "The sky is clear."
+    },
+    {
+        "word": "Ventus",
+        "pronounce": "WEHN-toos",
+        "meaning": "Wind",
+        "example": "Ventus fortis flat.",
+        "translation": "A strong wind blows."
+    },
+    {
+        "word": "Pluvia",
+        "pronounce": "PLOO-wee-ah",
+        "meaning": "Rain",
+        "example": "Pluvia terram rigat.",
+        "translation": "The rain waters the earth."
+    },
+    {
+        "word": "Dum spiro, spero",
+        "pronounce": "doom SPEE-roh SPEH-roh",
+        "meaning": "While I breathe, I hope",
+        "example": "Dum spiro, spero.",
+        "translation": "While I breathe, I hope. - Traditional Latin proverb"
+    },
+    {
+        "word": "Nix",
+        "pronounce": "NIKS",
+        "meaning": "Snow",
+        "example": "Mix terram tegit.",
+        "translation": "Snow covers the ground."
+    },
+    {
+        "word": "Nubes",
+        "pronounce": "NOO-behs",
+        "meaning": "Cloud",
+        "example": "Nubes solem celat.",
+        "translation": "The cloud hides the sun."
+    },
+    {
+        "word": "Ver",
+        "pronounce": "WEHR",
+        "meaning": "Spring",
+        "example": "Ver advenit.",
+        "translation": "Spring arrives."
+    },
+    {
+        "word": "Aestas",
+        "pronounce": "AIS-tahs",
+        "meaning": "Summer",
+        "example": "Aestas calida est.",
+        "translation": "Summer is hot."
+    },
+    {
+        "word": "Autumnus",
+        "pronounce": "ow-TOOM-noos",
+        "meaning": "Autumn, fall",
+        "example": "Autumnus advenit.",
+        "translation": "Autumn arrives."
+    },
+    {
+        "word": "Hiems",
+        "pronounce": "HEE-ehms",
+        "meaning": "Winter",
+        "example": "Hiems frigida est.",
+        "translation": "Winter is called."
+    },
+    {
+        "word": "Ars longa, vita brevis",
+        "pronounce": "arss LOHN-gah WEE-tah BREH-wis",
+        "meaning": "Art is long, life is short",
+        "example": "Ars longa, vita brevis, occasio praeceps, experimentum periculosum, iudicium difficile.",
+        "translation": "Art is long, life is short, opportunity fleeting, experiment dangerous, judgment difficult. - Hippocratic aphorism"
+    },
+    {
+        "word": "Dies",
+        "pronounce": "DEE-ehs",
+        "meaning": "Day",
+        "example": "Dies longus est.",
+        "translation": "The day is long."
+    },
+    {
+        "word": "Herba",
+        "pronounce": "HEHR-bah",
+        "meaning": "Grass, herb",
+        "example": "Herba viridis est.",
+        "translation": "The grass is green."
+    },
+    {
+        "word": "Saxum",
+        "pronounce": "SAHK-soom",
+        "meaning": "Rock, stone",
+        "example": "Saxum magnum est.",
+        "translation": "The rock is large."
+    },
+    {
+        "word": "Insula",
+        "pronounce": "EEN-soo-lah",
+        "meaning": "Island",
+        "example": "Insula in mari est.",
+        "translation": "The island is in the sea."
+    },
+    {
+        "word": "Rivus",
+        "pronounce": "REE-woos",
+        "meaning": "Stream, brook",
+        "example": "Rivus per silvam fluit.",
+        "translation": "The stream flows through the forest."
+    },
+    {
+        "word": "Unda",
+        "pronounce": "OON-dah",
+        "meaning": "Wave",
+        "example": "Unda ad litus venit.",
+        "translation": "The wave comes to the shore."
+    },
+    {
+        "word": "Errare humanum est",
+        "pronounce": "ehr-RAH-reh hoo-MAH-noom ehst",
+        "meaning": "To err is human",
+        "example": "Cuiusvis hominis est errare, nullius nisi insipientis in errore perseverare.",
+        "translation": "Anyone can make a mistake; only a fool persists in error. - Cicero"
+    },
+    {
+        "word": "REX",
+        "pronounce": "REHKS",
+        "meaning": "Kings",
+        "example": "Rex populum regit.",
+        "translation": "The king rules the people."
+    },
+    {
+        "word": "Regina",
+        "pronounce": "reh-GEEnah",
+        "meaning": "Queen",
+        "example": "Regina in palatio habitat.",
+        "translation": "The queen lives in the palace."
+    },
+    {
+        "word": "Senatus",
+        "pronounce": "seh-NAH-toos",
+        "meaning": "Senate",
+        "example": "Senatus de bello deliberat.",
+        "translation": "The Senate deliberates about war."
+    },
+    {
+        "word": "Populus",
+        "pronounce": "POH-poo-loos",
+        "meaning": "People, nation",
+        "example": "Populus Romanus fortis est.",
+        "translation": "The Roman people are strong."
+    },
+    {
+        "word": "Lex",
+        "pronounce": "LEHKS",
+        "meaning": "Law",
+        "example": "Lex omnibus civibusvalet.",
+        "translation": "The law applies to all citizens."
+    },
+    {
+        "word": "Miles",
+        "pronounce": "MEE-lehs",
+        "meaning": "Soldier",
+        "example": "Miles urbem defendit.",
+        "translation": "The soldier defends the city."
+    },
+    {
+        "word": "Nosce te ipsum",
+        "pronounce": "NOHS-keh teh EEP-soom",
+        "meaning": "Know yourself",
+        "example": "Nosce te ipsum.",
+        "translation": "Know yourself. - Ancient Greek maxim, rendered in Latin"
+    },
+    {
+        "word": "Gladius",
+        "pronounce": "GLAH-dee-oos",
+        "meaning": "Sword",
+        "example": "Miles gladium portat.",
+        "translation": "The soldier carries a sword."
+    },
+    {
+        "word": "Scutum",
+        "pronounce": "SKOO-toom",
+        "meaning": "Shield",
+        "example": "Scutum militem protegit.",
+        "translation": "The shield protects the soldier."
+    },
+    {
+        "word": "Bellum",
+        "pronounce": "BEHL-loom",
+        "meaning": "War",
+        "example": "Bellum longum est.",
+        "translation": "The war is long."
+    },
+    {
+        "word": "Victoria",
+        "pronounce": "wik-TOH-re-ah",
+        "meaning": "Victory",
+        "example": "Victoria militibus gaudium affert.",
+        "translation": "Victory brings joy to the soldiers."
+    },
+    {
+        "word": "Magister",
+        "pronounce": "mah-GIS-tehr",
+        "meaning": "Teacher, master",
+        "example": "Magister pueros docet.",
+        "translation": "The teacher teaches the boys."
+    },
+    {
+        "word": "Discipulus",
+        "pronounce": "dis-KEE-poo-loos",
+        "meaning": "Student, pupil",
+        "example": "Discipulus librum legit.",
+        "translation": "The student reads a book."
+    },
+    {
+        "word": "Sapere aude",
+        "pronounce": "sah-PEH-reh OW-deh",
+        "meaning": "Dare to be wise",
+        "example": "Dimidium facti, qui coepit, habet; sapere aude, incipe.",
+        "translation": "He who has begun is halfway done; dare to be wise, begin. - Horace"
+    },
+    {
+        "word": "Schola",
+        "pronounce": "SKOH-lah",
+        "meaning": "School",
+        "example": "Pueri ad scholam eunt.",
+        "translation": "The boys go to school."
+    },
+    {
+        "word": "Sapientia",
+        "pronounce": "sah-pee-EHN-tee-ah",
+        "meaning": "Wisdom",
+        "example": "Sapientia pretiosa est.",
+        "translation": "Wisdom is precious."
+    },
+    {
+        "word": "Mercator",
+        "pronounce": "mehr-KAH-tor",
+        "meaning": "Merchant, trader",
+        "example": "Mercator merces vendit.",
+        "translation": "The merchant sells goods."
+    },
+    {
+        "word": "Pecunia",
+        "pronounce": "peh-KOO-nee-ah",
+        "meaning": "Money",
+        "example": "Pecunia in arca est.",
+        "translation": "The money is in the chest."
+    },
+    {
+        "word": "Pretium",
+        "pronounce": "PREH-tee-oom",
+        "meaning": "Price, value",
+        "example": "Pretium magnum est.",
+        "translation": "The price is high."
+    },
+    {
+        "word": "Civis",
+        "pronounce": "KEE-wis",
+        "meaning": "Citizen",
+        "example": "Civis leges observat.",
+        "translation": "The citizen obeys the laws."
+    },
+    {
+        "word": "Odi et amo",
+        "pronounce": "OH-dee eht AH-moh",
+        "meaning": "I hate and I love",
+        "example": "Odi et amo. Quare id faciam, fortasse requiris.",
+        "translation": "I hate and I love. Perhaps you ask why I do this. - Catullus"
+    },
+    {
+        "word": "Libertas",
+        "pronounce": "lee-BEHR-tahs",
+        "meaning": "Freedoms, liberty",
+        "example": "Libertas omnibus cara est.",
+        "translation": "Freedom is dear to everyone."
+    },
+    {
+        "word": "Spes",
+        "pronounce": "SPEHS",
+        "meaning": "Hope",
+        "example": "Spes nobis vires dat.",
+        "translation": "Hope gives us strength."
+    },
+    {
+        "word": "Gaudium",
+        "pronounce": "GOW-dee-oom",
+        "meaning": "Joy, delight",
+        "example": "Gaudium magnum sentio.",
+        "translation": "I feel great joy."
+    },
+    {
+        "word": "Timor",
+        "pronounce": "TEE-mor",
+        "meaning": "Fear",
+        "example": "Timor animum occupat.",
+        "translation": "Fear takes hold of the mind."
     }
 ]
