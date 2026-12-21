@@ -21,8 +21,13 @@ body {
     max-width: 500px;
     padding: 2rem;
     margin: 2rem auto;
-    background-color: rgb(var(--color-ivory));
-    border: 1px solid rgb(var(--color-burgundy));
+    /*background-color: rgb(var(--color-ivory));*/
+    /*background-color: rgb(var(--color-ivory));*/
+    background-image: url("images/papyrus.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /*border: 1px solid rgb(var(--color-burgundy));*/
     box-sizing: border-box;
 }
 
