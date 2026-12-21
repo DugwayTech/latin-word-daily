@@ -817,5 +817,1740 @@
         "meaning": "Fear",
         "example": "Timor animum occupat.",
         "translation": "Fear takes hold of the mind."
+    },
+    {
+        "word": "Ratio",
+        "pronounce": "RAH-tee-oh",
+        "meaning": "Reason, calculation, method",
+        "example": "Ratio nos ad veritatem ducit.",
+        "translation": "Reason leads us to the truth."
+    },
+    {
+        "word": "Cogitatio",
+        "pronounce": "koh-gee-TAH-tee-oh",
+        "meaning": "Thought, reflection",
+        "example": "Cogitatio animum exercet.",
+        "translation": "Thought exercises the mind."
+    },
+    {
+        "word": "Dum differtur, vita transcurrit",
+        "pronounce": "DOOM dif-FEHR-toor WEE-tah trahns-KOOR-rit",
+        "meaning": "While we delay, life passes by",
+        "example": "Dum differtur vita transcurrit.",
+        "translation": "While life is postponed, it passes by. - Seneca"
+    },
+    {
+        "word": "Memoria",
+        "pronounce": "meh-MOH-ree-ah",
+        "meaning": "Memory, remembrance",
+        "example": "Memoria praeterita servat.",
+        "translation": "Memory preserves the past."
+    },
+    {
+        "word": "Intellectus",
+        "pronounce": "in-tehl-LEHK-toos",
+        "meaning": "Understanding, comprehension",
+        "example": "Intellectus per studium crescit.",
+        "translation": "Understanding grows through study."
+    },
+    {
+        "word": "Consilium",
+        "pronounce": "kohn-SEE-lee-oom",
+        "meaning": "Advice, plan, judgement",
+        "example": "Consilium sapientis utile est.",
+        "translation": "The advice of a wise person is useful."
+    },
+    {
+        "word": "Iustitia",
+        "pronounce": "yoos-TEE-tee-ah",
+        "meaning": "Justice, fairness",
+        "example": "Iustitia civitatem firmat.",
+        "translation": "Justice strengthens the community."
+    },
+    {
+        "word": "Aequitas",
+        "pronounce": "AI-kwee-tahs",
+        "meaning": "Fairness, equity",
+        "example": "Aequitas omnibus necessaria est.",
+        "translation": "Fairness is necessary for everyone."
+    },
+    {
+        "word": "Prudentia",
+        "pronounce": "proo-DEHN-tee-ah",
+        "meaning": "Wisdom, good judgment",
+        "example": "Prudentia pericula vitat.",
+        "translation": "Good judgment avoids dangers."
+    },
+    {
+        "word": "Nusquam est qui ubique est",
+        "pronounce": "NOOS-kwahm ehst kwee oo-BEE-kweh ehst",
+        "meaning": "He who is everywhere is nowhere",
+        "example": "Nusquam est qui ubique est.",
+        "translation": "He who is everywhere is nowhere. - Seneca"
+    },
+    {
+        "word": "Verum",
+        "pronounce": "WEH-room",
+        "meaning": "Truth, what is true",
+        "example": "Verum quaerere debemus.",
+        "translation": "We ought to seek the truth."
+    },
+    {
+        "word": "Fatum",
+        "pronounce": "FAH-toom",
+        "meaning": "Fate, destiny",
+        "example": "Fatum nemo effugere potest.",
+        "translation": "No one can escape fate."
+    },
+    {
+        "word": "Studium",
+        "pronounce": "STOO-dee-oom",
+        "meaning": "Study, enthusiasm, dedication",
+        "example": "Studium scientiam auget.",
+        "translation": "Study increases knowledge."
+    },
+    {
+        "word": "Doctrina",
+        "pronounce": "dohk-TREE-nah",
+        "meaning": "Teaching, learning, knowledge",
+        "example": "Doctrina mentem illuminat.",
+        "translation": "Learning enlightens the mind."
+    },
+    {
+        "word": "Disciplina",
+        "pronounce": "dis=kee-PLEE-nah",
+        "meaning": "Instruction, training, discipline",
+        "example": "Disciplina iuvenes format.",
+        "translation": "Education shapes young people."
+    },
+    {
+        "word": "Litterae",
+        "pronounce": "LEET-teh-rai",
+        "meaning": "Letters, literature, learning",
+        "example": "Litterae animum colunt.",
+        "translation": "Literature cultivates the mind."
+    },
+    {
+        "word": "Vivere militare est",
+        "pronounce": "WEE-weh-reh mee-lee-TAH-reh ehst",
+        "meaning": "To live is to struggle",
+        "example": "Atqui vivere, Lucili, militare est.",
+        "translation": "Indeed, Lucilius, to live is to serve as a soldier. - Seneca"
+    },
+    {
+        "word": "Ars",
+        "pronounce": "ARSS",
+        "meaning": "Art, Skill, Craft",
+        "example": "Ars exercitatione discitur.",
+        "translation": "A skill is learned through pratice."
+    },
+    {
+        "word": "Experientia",
+        "pronounce": "ehks-peh-ree-EHN-tee-ah",
+        "meaning": "Experience",
+        "example": "Experientia nos docet.",
+        "translation": "Experience teaches us."
+    },
+    {
+        "word": "Sapientis",
+        "pronounce": "sah-pee-EHN-tis",
+        "meaning": "Of a wise person",
+        "example": "Verba sapientis audi.",
+        "translation": "Listen to the words of a wise person."
+    },
+    {
+        "word": "Voluntas",
+        "pronounce": "woh-LOON-tahs",
+        "meaning": "Will, desire, intention",
+        "example": "Voluntas firma difficultates.",
+        "translation": "A firm will overcomes difficulties."
+    },
+    {
+        "word": "Libido",
+        "pronounce": "LEE-bee-doh",
+        "meaning": "Desire, longing, impulse",
+        "example": "Libido rationem saepe vincit.",
+        "translation": "Desire often overcomes reason."
+    },
+    {
+        "word": "Finis",
+        "pronounce": "Fee-nis",
+        "meaning": "End, boundary, purpose",
+        "example": "Omis via finem habet.",
+        "translation": "Every road has an end."
+    },
+    {
+        "word": "Arma virumque cano",
+        "pronounce": "AHR-mah wee-ROOM-kweh KAH-noh",
+        "meaning": "I sing of arms and the man",
+        "example": "Arma virumque cano, Troiae qui primus ab oris Italiam, fato profugus, Laviniaque venit litora.",
+        "translation": "I sing of arms and the man who first came from the shores of Troy to Italy and the Lavinian coast, driven by fate into exile. - Virgil"
+    },
+    {
+        "word": "Cor",
+        "pronounce": "KOR",
+        "meaning": "Heart",
+        "example": "Cor fortiter pulsat.",
+        "translation": "The heart beats strongly."
+    },
+    {
+        "word": "Iuppiter",
+        "pronounce": "YOOP-pee-tehr",
+        "meaning": "Jupiter, king of the Roman gods",
+        "example": "Iuppiter caelum et tonitrua regit.",
+        "translation": "Jupiter rules the sky and thunder."
+    },
+    {
+        "word": "Iuno",
+        "pronounce": "YOO-noh",
+        "meaning": "Juno, queen of the Roman gods",
+        "example": ".",
+        "translation": "."
+    },
+    {
+        "word": "Mars",
+        "pronounce": "MAHRS",
+        "meaning": "Mars, Romangod of war",
+        "example": "Mars deus belli est.",
+        "translation": "Mars is the god of war."
+    },
+    {
+        "word": "Venus",
+        "pronounce": "WEH-noos",
+        "meaning": "Venus, goddess of love and beauty",
+        "example": "Neptunus maria regit.",
+        "translation": "Neptune rules the seas."
+    },
+    {
+        "word": "Minerva",
+        "pronounce": "mee-NEHR-wah",
+        "meaning": "Minerva, goddess of wisdom and crafts",
+        "example": "Minerva sapientiae dea est.",
+        "translation": "Minerva is the goddess of wisdom."
+    },
+    {
+        "word": "O tempora, o mores!",
+        "pronounce": "OH TEHM-poh-rah OH MOH-rehs",
+        "meaning": "Oh, the times! Oh, the morals!",
+        "example": "O tempora, o mores! Senatus haec intellegit. Consul videt; hic tamen vivit.",
+        "translation": "Oh, the times! Oh, the morals! The Senate understands these things. The consul sees them; yet this man still lives. - Cicero"
+    },
+    {
+        "word": "Mercurius",
+        "pronounce": "mehr-KOO-ree-oos",
+        "meaning": "Mercury, messenger of the gods",
+        "example": "Mercurius nuntius deorum est.",
+        "translation": "Mercury is the messenger of the gods."
+    },
+    {
+        "word": "Diana",
+        "pronounce": "dee-AH-nah",
+        "meaning": "Diana, goddess of the hunt",
+        "example": "Diana silvas amat.",
+        "translation": "Diana loves the forests."
+    },
+    {
+        "word": "Apollo",
+        "pronounce": "ah-POHL-loh",
+        "meaning": "Apollo, god associated with music and prophecy",
+        "example": "Apollo musicam amat.",
+        "translation": "Apollo loves music."
+    },
+    {
+        "word": "Vesta",
+        "pronounce": "WEHS-tah",
+        "meaning": "Vesta, godded of the hearth",
+        "example": "Vesta ignem sacrum custodit.",
+        "translation": "Vesta guards the sacred fire."
+    },
+    {
+        "word": "Deus",
+        "pronounce": "DEH-oos",
+        "meaning": "God, deity",
+        "example": "Romani multos deos colebant.",
+        "translation": "The Romans worshipped many gods."
+    },
+    {
+        "word": "Dea",
+        "pronounce": "DEH-ah",
+        "meaning": "Goddess",
+        "example": "Minerva dea sapientiae est.",
+        "translation": "Minerva is the goddess of wisdom."
+    },
+    {
+        "word": "Virtus est vitium fugere",
+        "pronounce": "WEER-toos ehst WEE-tee-oom FOO-geh-reh",
+        "meaning": "Virtue is avoiding vice",
+        "example": "Virtus est vitium fugere et sapientia prima stultitia caruisse.",
+        "translation": "Virtue is avoiding vice, and the first step toward wisdom is to have escaped foolishness. - Horace"
+    },
+    {
+        "word": "Sacerdos",
+        "pronounce": "sah-KEHR-dohs",
+        "meaning": "Priest, priestess",
+        "example": "Sacerdos sacrificium parat.",
+        "translation": "The priest prepares a sacrifice."
+    },
+    {
+        "word": "Ara",
+        "pronounce": "AH-rah",
+        "meaning": "Altar",
+        "example": "Sacerdos ad aram stat.",
+        "translation": "The priest stands at the altar."
+    },
+    {
+        "word": "Numen",
+        "pronounce": "NOO-mehn",
+        "meaning": "Divine power, divine will",
+        "example": "Numen deorum magnum est.",
+        "translation": "The divine power of the gods is great."
+    },
+    {
+        "word": "Oraculum",
+        "pronounce": "oh-RAH-koo-loom",
+        "meaning": "Oracle, divine prophecy",
+        "example": "Oraculum futura praedicit.",
+        "translation": "The oracle foretells future events."
+    },
+    {
+        "word": "Augur",
+        "pronounce": "OW-goor",
+        "meaning": "Augur, interpreter of omens",
+        "example": "Augur aves observat.",
+        "translation": "The augur observes the birds."
+    },
+    {
+        "word": "Omen",
+        "pronounce": "OH-mehn",
+        "meaning": "Omen, sign of future events",
+        "example": "Omen bonum spem affert.",
+        "translation": "A good omen brings hope."
+    },
+    {
+        "word": "Non omnia grandior aetas",
+        "pronounce": "nohn OHM-nee-ah GRAHN-dee-or AI-tahs",
+        "meaning": "Not everything about old age is undesirable",
+        "example": "Non omnia grandior aetas, quae fugiamus, habet: seris venit usus ab annis.",
+        "translation": "Advancing age does not bring only things we should avoid; experience comes with later years. - Ovid"
+    },
+    {
+        "word": "Toga",
+        "pronounce": "TOH-gah",
+        "meaning": "Toga, traditional Roman garment",
+        "example": "Senator togam albam gerit.",
+        "translation": "The senator wears a white toga."
+    },
+    {
+        "word": "Tunica",
+        "pronounce": "TOO-nee-kah",
+        "meaning": "Tunic",
+        "example": "Puer tunicam novam gerit.",
+        "translation": "The boy wears a new tunic."
+    },
+    {
+        "word": "Calceus",
+        "pronounce": "KAHL-keh-oos",
+        "meaning": "Shoe",
+        "example": "Calceus in solo iacet.",
+        "translation": "The shoe lies on the floor."
+    },
+    {
+        "word": "Pallium",
+        "pronounce": "PAH-lee-oom",
+        "meaning": "Cloak, mantle",
+        "example": "Vir pallium gerit.",
+        "translation": "The man wears a cloak."
+    },
+    {
+        "word": "Anulus",
+        "pronounce": "AH-noo-loos",
+        "meaning": "Ring",
+        "example": "Femina anulum aureum gerit.",
+        "translation": "The woman wears a gold ring."
+    },
+    {
+        "word": "Mensa",
+        "pronounce": "MEHN-sah",
+        "meaning": "Table",
+        "example": "Panis in mensa est.",
+        "translation": "The bread is on the table."
+    },
+    {
+        "word": "Homo sum",
+        "pronounce": "HOH-moh soom",
+        "meaning": "I am human",
+        "example": "Homo sum, humani nihil a me alienum puto.",
+        "translation": "I am human; I consider nothing human foreign to me. - Terence"
+    },
+    {
+        "word": "Sella",
+        "pronounce": "SEHL-lah",
+        "meaning": "Chair. seat",
+        "example": "Magister in sella sedet.",
+        "translation": "."
+    },
+    {
+        "word": "Lectus",
+        "pronounce": "LEHK-toos",
+        "meaning": "Bed, Couch",
+        "example": "Puer in lecto dormit.",
+        "translation": "The boy sleeps in bed."
+    },
+    {
+        "word": "Lucerna",
+        "pronounce": "loo-KEHR-nah",
+        "meaning": "Oil lamp",
+        "example": "Lucerna cubiculum illuminat.",
+        "translation": "The lamp lights the room."
+    },
+    {
+        "word": "Arca",
+        "pronounce": "AHR-kah",
+        "meaning": "Chest, storage box",
+        "example": "Pecunia in arca servatur.",
+        "translation": "Money is kept in the chest."
+    },
+    {
+        "word": "Cubiculum",
+        "pronounce": "koo-BEE-koo-loom",
+        "meaning": "Bedroom, sleeping chamber",
+        "example": "Puella in cubiculo dormit.",
+        "translation": "The girl sleeps in the bedroom."
+    },
+    {
+        "word": "Atrium",
+        "pronounce": "AH-tree-oom",
+        "meaning": "Central hall of a Roman house",
+        "example": "Familia in atrio convenit.",
+        "translation": "The family gathers in the atrium."
+    },
+    {
+        "word": "Virtus clara aeternaque habetur",
+        "pronounce": "WEER-toos KLAH-rah ai-TEHR-nah-kweh hah-BEH-toor",
+        "meaning": "Virtue is regarded as glorious and everlasting",
+        "example": "Nam divitiarum et formae gloria fluxa atque fragilis est, virtus clara aeternaque habetur.",
+        "translation": "For the glory of wealth and beauty is fleeting and fragile, but virtue is regarded as glorious and everlasting. - Sallust"
+    },
+    {
+        "word": "Ianua",
+        "pronounce": "YAH-noo-ah",
+        "meaning": "Door",
+        "example": "Ianua aperta est.",
+        "translation": "The dor is open."
+    },{
+        "word": "Fenestra",
+        "pronounce": "feh-NEHS-trah",
+        "meaning": "Window",
+        "example": "Lux per fenestram intrat.",
+        "translation": "Light enters through the window."
+    },
+    {
+        "word": "Paries",
+        "pronounce": "PAH-ree-ehs",
+        "meaning": "Wall",
+        "example": "Paries altus est.",
+        "translation": "The wall is tall."
+    },
+    {
+        "word": "Lavo",
+        "pronounce": "LAH-woh",
+        "meaning": "I wash",
+        "example": "Manus aqua lavo.",
+        "translation": "I wash my hands with water."
+    },
+    {
+        "word": "Coquo",
+        "pronounce": "KOH-kwoh",
+        "meaning": "I cook",
+        "example": "Cenam coquo.",
+        "translation": "I cook dinner."
+    },
+    {
+        "word": "Mundo",
+        "pronounce": "MOON-doh",
+        "meaning": "I clean",
+        "example": "Domum mundo.",
+        "translation": "I clean the house."
+    },
+    {
+        "word": "Tantum religio potuit suadere malorum",
+        "pronounce": "TAHN-toom reh-LEE-gee-oh POH-too-eet SWAH-deh-reh mah-LOH-room",
+        "meaning": "Religion could inspire such great evils",
+        "example": "Tantum religio potuit suadere malorum.",
+        "translation": "Such great evils could religion persuade. - Lucretius"
+    },
+    {
+        "word": "Aperio",
+        "pronounce": "ah-PEH-ree-oh",
+        "meaning": "I open",
+        "example": "Ianuam aperio.",
+        "translation": "I open the door."
+    },
+    {
+        "word": "Claudo",
+        "pronounce": "KLOW-doh",
+        "meaning": "I close, shut",
+        "example": "Fenestrae claudo.",
+        "translation": "I close the windows."
+    },
+    {
+        "word": "Theatrum",
+        "pronounce": "THEH-ah-troom",
+        "meaning": "Theater",
+        "example": "Populus in theatro fabulam spectat.",
+        "translation": "The people watch a play in the theater."
+    },
+    {
+        "word": "Histrio",
+        "pronounce": "HIS-tree-oh",
+        "meaning": "Actor, stage performer",
+        "example": "Histrio in scaena fabulam agit.",
+        "translation": "The actor performs a play on the stage."
+    },
+    {
+        "word": "Scaena",
+        "pronounce": "SKAI-nah",
+        "meaning": "Stage, theatrical scene",
+        "example": "Histriones in scaena stant.",
+        "translation": "The actors stand on the stage."
+    },
+    {
+        "word": "Fabula",
+        "pronounce": "FAH-boo-lah",
+        "meaning": "Story, play, tale",
+        "example": "Fabula spectatores delectat.",
+        "translation": "The play delights the spectators."
+    },
+    {
+        "word": "Bis vincit qui se vincit",
+        "pronounce": "BIS WEEN-kit kwee seh WEEN-kit",
+        "meaning": "He conquers twice who conquers himself",
+        "example": "Bis vincit qui se vincit in victoria.",
+        "translation": "He conquers twice who conquers himself in victory. - Publilius Syrus"
+    },
+    {
+        "word": "Spectaculum",
+        "pronounce": "spehk-TAH-koo-loom",
+        "meaning": "Show, spectacle, public entertainment",
+        "example": "Magna turba ad spectaculum venit.",
+        "translation": "A large crowd comes to the show."
+    },
+    {
+        "word": "Ludus",
+        "pronounce": "LOO-doos",
+        "meaning": "Game, play, amusement",
+        "example": "Pueri ludo gaudent.",
+        "translation": "The boys enjoy the game."
+    },
+    {
+        "word": "Certamen",
+        "pronounce": "kehr-TAH-mehn",
+        "meaning": "Contest, competition",
+        "example": "Athletae in certamine contendunt.",
+        "translation": "The athletes compete in the contest."
+    },
+    {
+        "word": "Athleta",
+        "pronounce": "aht-LEH-tah",
+        "meaning": "Athlete, competitor",
+        "example": "Athleta victoriam petit.",
+        "translation": "The athlete seeks victory."
+    },
+    {
+        "word": "Pila",
+        "pronounce": "PEE-lah",
+        "meaning": "Ball",
+        "example": "Puer pilam iacit.",
+        "translation": "The boy throws the ball."
+    },
+    {
+        "word": "Alea",
+        "pronounce": "AH-leh-ah",
+        "meaning": "Die, game of chance",
+        "example": "Amici aleis ludunt.",
+        "translation": "The friends play with dice."
+    },
+    {
+        "word": "Forsan et haec olim meminisse iuvabit",
+        "pronounce": "FOR-sahn eht haik OH-lim meh-mee-NIS-seh yoo-WAH-bit",
+        "meaning": "Perhaps someday it will help to remember even these things",
+        "example": "Forsan et haec olim meminisse iuvabit.",
+        "translation": "Perhaps someday it will be a pleasure to remember even these things. - Virgil, Aeneid"
+    },
+    {
+        "word": "Musica",
+        "pronounce": "MOO-see-kah",
+        "meaning": "Music",
+        "example": "Musica animum delectat.",
+        "translation": "Music delights the mind."
+    },
+    {
+        "word": "Cithara",
+        "pronounce": "KEE-thah-rah",
+        "meaning": "Cithara, a stringed musical instrument",
+        "example": "Musicus cithara canit.",
+        "translation": "The musician plays the cithara."
+    },
+    {
+        "word": "Tibia",
+        "pronounce": "TEE-bee-ah",
+        "meaning": "Flute, pipe",
+        "example": "Tibicen tibia canit.",
+        "translation": "The flute player plays the flute."
+    },
+    {
+        "word": "Cantus",
+        "pronounce": "KAHN-toos",
+        "meaning": "Song, singing",
+        "example": "Cantus puellae pulcher est.",
+        "translation": "The girl's singing is beautiful."
+    },
+    {
+        "word": "Saltatio",
+        "pronounce": "sahl-TAH-tee-oh",
+        "meaning": "Dancing, dance",
+        "example": "Saltatio convivas delectat.",
+        "translation": "The dancing delights the guests."
+    },
+    {
+        "word": "Festum",
+        "pronounce": "FEHS-toom",
+        "meaning": "Festival, holiday, celebration",
+        "example": "Populus festum celebrat.",
+        "translation": "The people celebrate the festival."
+    },
+    {
+        "word": "Timeo Danaos et dona ferentis",
+        "pronounce": "TEE-meh-oh DAH-nah-ohs eht DOH-nah feh-REHN-tees",
+        "meaning": "I fear the Greeks even when they bring gifts",
+        "example": "Quidquid id est, timeo Danaos et dona ferentis.",
+        "translation": "Whatever it is, I fear the Greeks even when they bring gifts. - Virgil, Aeneid"
+    },
+    {
+        "word": "Convivium",
+        "pronounce": "kohn-WEE-wee-oom",
+        "meaning": "Banquet, feast, gathering",
+        "example": "Amici ad convivium conveniunt.",
+        "translation": "Friends gather for a banquet."
+    },
+    {
+        "word": "Corona",
+        "pronounce": "koh-ROH-nah",
+        "meaning": "Wreath, crown, garland",
+        "example": "Victor coronam accipit.",
+        "translation": "The winner receives a wreath."
+    },
+    {
+        "word": "Pompa",
+        "pronounce": "POHM-pah",
+        "meaning": "Procession, ceremonial parade",
+        "example": "Pompa per vias urbis procedit.",
+        "translation": "The procession advances through the city streets."
+    },
+    {
+        "word": "Risus",
+        "pronounce": "REE-soos",
+        "meaning": "Laughter",
+        "example": "Risus amicorum cubiculum implet.",
+        "translation": "The laughter of friends fills the room."
+    },
+    {
+        "word": "Agricola",
+        "pronounce": "ah-GREE-koh-lah",
+        "meaning": "Farmer",
+        "example": "Agricola terram arat.",
+        "translation": "The farmer plows the land."
+    },
+    {
+        "word": "Ager",
+        "pronounce": "AH-gehr",
+        "meaning": "Field, farmland",
+        "example": "Agricola in agro laborat.",
+        "translation": "The farmer works in the field."
+    },
+    {
+        "word": "Animo imperabit sapiens",
+        "pronounce": "AH-nee-moh im-peh-RAH-bit SAH-pee-ehns",
+        "meaning": "The wise person will command their own mind",
+        "example": "Animo imperabit sapiens, stultus serviet.",
+        "translation": "The wise person will rule their mind; the fool will serve it. - Publilius Syrus"
+    },
+    {
+        "word": "Aratrum",
+        "pronounce": "ah-RAH-troom",
+        "meaning": "Plow",
+        "example": "Agricola aratro terram arat.",
+        "translation": "The farmer plows the land with a plow."
+    },
+    {
+        "word": "Semen",
+        "pronounce": "SEH-mehn",
+        "meaning": "Seed",
+        "example": "Agricola semina in terra spargit.",
+        "translation": "The farmer scatters seeds on the ground."
+    },
+    {
+        "word": "Messis",
+        "pronounce": "MEHS-sis",
+        "meaning": "Harvest, crop",
+        "example": "Messis magna est.",
+        "translation": "The harvest is plentiful."
+    },
+    {
+        "word": "Frumentum",
+        "pronounce": "froo-MEHN-toom",
+        "meaning": "Grain, wheat",
+        "example": "Frumentum in agris crescit.",
+        "translation": "Grain grows in the fields."
+    },
+    {
+        "word": "Triticum",
+        "pronounce": "TREE-tee-koom",
+        "meaning": "Wheat",
+        "example": "Agricola triticum metit.",
+        "translation": "The farmer harvests wheat."
+    },
+    {
+        "word": "Hordeum",
+        "pronounce": "HOR-deh-oom",
+        "meaning": "Barley",
+        "example": "Hordeum in agro crescit.",
+        "translation": "Barley grows in the field."
+    },
+    {
+        "word": "Amicum an nomen habeas",
+        "pronounce": "ah-MEE-koom ahn NOH-mehn HAH-beh-ahs",
+        "meaning": "Whether you have a friend or only the name of one",
+        "example": "Amicum an nomen habeas, aperit calamitas.",
+        "translation": "Misfortune reveals whether you have a true friend or merely the name of one. - Publilius Syrus"
+    },
+    {
+        "word": "Uva",
+        "pronounce": "OO-wah",
+        "meaning": "Grape",
+        "example": "Uvae in vinea crescunt.",
+        "translation": "Grapes grow in the vineyard."
+    },
+    {
+        "word": "Vinea",
+        "pronounce": "WEE-neh-ah",
+        "meaning": "Vineyard",
+        "example": "Agricola in vinea laborat.",
+        "translation": "The farmer works in the vineyard."
+    },
+    {
+        "word": "Oliva",
+        "pronounce": "oh-LEE-wah",
+        "meaning": "Olive",
+        "example": "Olivae in arbore crescunt.",
+        "translation": "Olives grow on the tree."
+    },
+    {
+        "word": "Oleum",
+        "pronounce": "OH-leh-oom",
+        "meaning": "Oil, olive oil",
+        "example": "Oleum ex olivis fit.",
+        "translation": "Oil is made from olives."
+    },
+    {
+        "word": "Radix",
+        "pronounce": "RAH-diks",
+        "meaning": "Root",
+        "example": "Radices aquam e terra trahunt.",
+        "translation": "Roots draw water from the soil."
+    },
+    {
+        "word": "Folium",
+        "pronounce": "FOH-lee-oom",
+        "meaning": "Leaf",
+        "example": "Folium de arbore cadit.",
+        "translation": "A leaf falls from the tree."
+    },
+    {
+        "word": "Nihil differamus",
+        "pronounce": "NEE-hil dif-feh-RAH-moos",
+        "meaning": "Let us put nothing off",
+        "example": "Nihil differamus; cotidie cum vita paria faciamus.",
+        "translation": "Let us put nothing off; let us settle our accounts with life each day. - Seneca"
+    },
+    {
+        "word": "Ramus",
+        "pronounce": "RAH-moos",
+        "meaning": "Branch",
+        "example": "Avis in ramo sedet.",
+        "translation": "The bird sits on a branch."
+    },
+    {
+        "word": "Aro",
+        "pronounce": "AH-roh",
+        "meaning": "I plow",
+        "example": "Agrum aro.",
+        "translation": "I plow the field."
+    },
+    {
+        "word": "Sero",
+        "pronounce": "SEH-roh",
+        "meaning": "I sow, plant",
+        "example": "Semina in agro sero.",
+        "translation": "I sow seeds in the field."
+    },
+    {
+        "word": "Meto",
+        "pronounce": "MEH-toh",
+        "meaning": "I harvest, reap",
+        "example": "Frumentum meto.",
+        "translation": "I harvest grain."
+    },
+    {
+        "word": "Cresco",
+        "pronounce": "KREHS-koh",
+        "meaning": "I grow, increase",
+        "example": "Cresco sicut arbor.",
+        "translation": "I grow like a tree."
+    },
+    {
+        "word": "Colo",
+        "pronounce": "KOH-loh",
+        "meaning": "I cultivate, tend",
+        "example": "Hortum colo.",
+        "translation": "I cultivate the garden."
+    },
+    {
+        "word": "Quod fecit, quisque tuetur opus",
+        "pronounce": "kwohd FEH-kit KWEES-kweh too-EH-toor OH-poos",
+        "meaning": "Everyone protects the work they have made",
+        "example": "Quod fecit, quisque tuetur opus.",
+        "translation": "Everyone protects the work they have made. - Ovid"
+    },
+    {
+        "word": "Corpus",
+        "pronounce": "KOR-poos",
+        "meaning": "Body",
+        "example": "Corpus humanum multas partes habet.",
+        "translation": "The human body has many parts."
+    },
+    {
+        "word": "Caput",
+        "pronounce": "KAH-poot",
+        "meaning": "Head",
+        "example": "Puer caput movet.",
+        "translation": "The boy moves his head."
+    },
+    {
+        "word": "Manus",
+        "pronounce": "MAH-noos",
+        "meaning": "Hand",
+        "example": "Puella manum levat.",
+        "translation": "The girl raises her hand."
+    },
+    {
+        "word": "Pes",
+        "pronounce": "PEHS",
+        "meaning": "Foot",
+        "example": "Miles pedem movet.",
+        "translation": "The soldier moves his foot."
+    },
+    {
+        "word": "Oculus",
+        "pronounce": "OH-koo-loos",
+        "meaning": "Eye",
+        "example": "Oculis meis stellas video.",
+        "translation": "I see the stars with my eyes."
+    },
+    {
+        "word": "Auris",
+        "pronounce": "OW-ris",
+        "meaning": "Ear",
+        "example": "Auribus meis musicam audio.",
+        "translation": "I hear music with my ears."
+    },
+    {
+        "word": "O vitae philosophia dux",
+        "pronounce": "oh WEE-tai pee-loh-SOH-pee-ah dooks",
+        "meaning": "O philosophy, guide of life",
+        "example": "O vitae philosophia dux, o virtutis indagatrix expultrixque vitiorum!",
+        "translation": "O philosophy, guide of life, seeker of virtue and banisher of vice! - Cicero"
+    },
+    {
+        "word": "Nasus",
+        "pronounce": "NAH-soos",
+        "meaning": "Nose",
+        "example": "Nasus in media facie est.",
+        "translation": "The nose is in the middle of the face."
+    },
+    {
+        "word": "Os",
+        "pronounce": "OHS",
+        "meaning": "Mouth",
+        "example": "Puer os aperit.",
+        "translation": "The boy opens his mouth."
+    },
+    {
+        "word": "Dens",
+        "pronounce": "DEHNS",
+        "meaning": "Tooth",
+        "example": "Dens mihi dolet.",
+        "translation": "My tooth hurts."
+    },
+    {
+        "word": "Lingua",
+        "pronounce": "LEEN-gwah",
+        "meaning": "Tongue, language",
+        "example": "Lingua Latina pulchra est.",
+        "translation": "The Latin language is beautiful."
+    },
+    {
+        "word": "Medicus",
+        "pronounce": "MEH-dee-koos",
+        "meaning": "Doctor, physician",
+        "example": "Medicus aegrotum curat.",
+        "translation": "The doctor treats the sick person."
+    },
+    {
+        "word": "Medicina",
+        "pronounce": "meh-dee-KEE-nah",
+        "meaning": "Medicine, medical treatment",
+        "example": "Medicina aegrotum adiuvat.",
+        "translation": "Medicine helps the sick person."
+    },
+    {
+        "word": "Ab alio expectes",
+        "pronounce": "ahb AH-lee-oh ehk-SPEHK-tehs",
+        "meaning": "Expect the same treatment from others",
+        "example": "Ab alio expectes, alteri quod feceris.",
+        "translation": "Expect from another what you have done to someone else. - Publilius Syrus"
+    },
+    {
+        "word": "Valetudo",
+        "pronounce": "wah-leh-TOO-doh",
+        "meaning": "Health, physical condition",
+        "example": "Bona valetudo magni pretii est.",
+        "translation": "Good health is of great value."
+    },
+    {
+        "word": "Morbus",
+        "pronounce": "MOR-boos",
+        "meaning": "Disease, illness",
+        "example": "Morbus corpus debilitat.",
+        "translation": "Illness weakens the body."
+    },
+    {
+        "word": "Febris",
+        "pronounce": "FEH-bris",
+        "meaning": "Fever",
+        "example": "Puer febrem habet.",
+        "translation": "The boy has a fever."
+    },
+    {
+        "word": "Vulnus",
+        "pronounce": "WOOL-noos",
+        "meaning": "Wound, injury",
+        "example": "Medicus vulnus curat.",
+        "translation": "The doctor treats the wound."
+    },
+    {
+        "word": "Remedium",
+        "pronounce": "reh-MEH-dee-oom",
+        "meaning": "Remedy, cure",
+        "example": "Medicus remedium parat.",
+        "translation": "The doctor prepares a remedy."
+    },
+    {
+        "word": "Sano",
+        "pronounce": "SAH-noh",
+        "meaning": "I heal, cure",
+        "example": "Vulnera sano.",
+        "translation": "I heal wounds."
+    },
+    {
+        "word": "Hic murus aeneus esto",
+        "pronounce": "HIK MOO-roos AI-neh-oos EHS-toh",
+        "meaning": "Let this be your wall of bronze",
+        "example": "Hic murus aeneus esto, nil conscire sibi, nulla pallescere culpa.",
+        "translation": "Let this be your wall of bronze: to have a clear conscience and no guilt to make you turn pale. - Horace"
+    },
+    {
+        "word": "Curo",
+        "pronounce": "KOO-roh",
+        "meaning": "I care for, treat",
+        "example": "Aegrotum curo.",
+        "translation": "I care for the sick person."
+    },
+    {
+        "word": "Sanitas",
+        "pronounce": "SAH-nee-tahs",
+        "meaning": "Health, soundness",
+        "example": "Sanitas omnibus cara est.",
+        "translation": "Health is precious to everyone."
+    },
+    {
+        "word": "Aedificium",
+        "pronounce": "ai-dee-FEE-kee-oom",
+        "meaning": "Building, structure",
+        "example": "Aedificium magnum est.",
+        "translation": "The building is large."
+    },
+    {
+        "word": "Columna",
+        "pronounce": "koh-LOOM-nah",
+        "meaning": "Column, pillar",
+        "example": "Columna templum sustinet.",
+        "translation": "The column supports the temple."
+    },
+    {
+        "word": "Arcus",
+        "pronounce": "AHR-koos",
+        "meaning": "Arch, bow",
+        "example": "Arcus viam ornat.",
+        "translation": "The arch decorates the road."
+    },
+    {
+        "word": "Murus",
+        "pronounce": "MOO-roos",
+        "meaning": "Wall, defensive wall",
+        "example": "Murus urbem defendit.",
+        "translation": "The wall protects the city."
+    },
+    {
+        "word": "Omnes horas complectere",
+        "pronounce": "OHM-nehs HOH-rahs kohm-PLEHK-teh-reh",
+        "meaning": "Embrace every hour",
+        "example": "Omnes horas complectere; sic fiet ut minus ex crastino pendeas.",
+        "translation": "Embrace every hour; in this way you will depend less on tomorrow. - Seneca"
+    },
+    {
+        "word": "Turris",
+        "pronounce": "TOOR-ris",
+        "meaning": "Tower",
+        "example": "Turris alta est.",
+        "translation": "The tower is tall."
+    },
+    {
+        "word": "Lapis",
+        "pronounce": "LAH-pis",
+        "meaning": "Stone",
+        "example": "Lapis gravis est.",
+        "translation": "The stone is heavy."
+    },
+    {
+        "word": "Later",
+        "pronounce": "LAH-tehr",
+        "meaning": "Brick",
+        "example": "Murus ex lateribus construitur.",
+        "translation": "The wall is built from bricks."
+    },
+    {
+        "word": "Calx",
+        "pronounce": "KALKS",
+        "meaning": "Lime, limestone",
+        "example": "Calx ad aedificandum utilis est.",
+        "translation": "Lime is useful for building."
+    },
+    {
+        "word": "Ferrum",
+        "pronounce": "FEHR-room",
+        "meaning": "Iron",
+        "example": "Ferrum durum est.",
+        "translation": "Iron is hard."
+    },
+    {
+        "word": "Lignum",
+        "pronounce": "LEEG-noom",
+        "meaning": "Wood, timber",
+        "example": "Lignum in domo adhibetur.",
+        "translation": "Wood is used in the house."
+    },
+    {
+        "word": "Homo homini lupus",
+        "pronounce": "HOH-moh HOH-mee-nee LOO-poos",
+        "meaning": "Man is a wolf to man",
+        "example": "Lupus est homo homini, non homo, quom qualis sit non novit.",
+        "translation": "A man is a wolf, not a man, to someone who does not know his character. - Plautus"
+    },
+    {
+        "word": "Aquaeductus",
+        "pronounce": "ah-kwai-DOOK-toos",
+        "meaning": "Aqueduct, water channel",
+        "example": "Aquaeductus aquam ad urbem ducit.",
+        "translation": "The aqueduct carries water to the city."
+    },
+    {
+        "word": "Cloaca",
+        "pronounce": "kloh-AH-kah",
+        "meaning": "Sewer, drainage channel",
+        "example": "Cloaca aquam ex urbe ducit.",
+        "translation": "The sewer carries water out of the city."
+    },
+    {
+        "word": "Fons",
+        "pronounce": "FOHNS",
+        "meaning": "Spring, fountain",
+        "example": "Aqua e fonte fluit.",
+        "translation": "Water flows from the spring."
+    },
+    {
+        "word": "Canalis",
+        "pronounce": "kah-NAH-lis",
+        "meaning": "Channel, pipe",
+        "example": "Aqua per canalem fluit.",
+        "translation": "Water flows through the channel."
+    },
+    {
+        "word": "Machina",
+        "pronounce": "MAH-kee-nah",
+        "meaning": "Machine, mechanical device",
+        "example": "Machina lapides graves tollit.",
+        "translation": "The machine lifts heavy stones."
+    },
+    {
+        "word": "Architectus",
+        "pronounce": "ahr-kee-TEHK-toos",
+        "meaning": "Architect, master builder",
+        "example": "Architectus templum aedificat.",
+        "translation": "The architect designs a temple."
+    },
+    {
+        "word": "Quot homines, tot sententiae",
+        "pronounce": "KWOHT HOH-mee-nehs TOHT sehn-TEHN-tee-ai",
+        "meaning": "As many people, so many opinions",
+        "example": "Quot homines, tot sententiae: suus cuique mos.",
+        "translation": "As many people, so many opinions; each has their own way. - Terence"
+    },
+    {
+        "word": "Faber",
+        "pronounce": "FAH-behr",
+        "meaning": "Craftsman, artisan",
+        "example": "Faber instrumenta facit.",
+        "translation": "The craftsman makes tools."
+    },
+    {
+        "word": "Opus",
+        "pronounce": "OH-poos",
+        "meaning": "Work, construction",
+        "example": "Opus difficile est.",
+        "translation": "The work is difficult."
+    },
+    {
+        "word": "Instrumentum",
+        "pronounce": "in-stroo-MEHN-toom",
+        "meaning": "Tool, equipment",
+        "example": "Faber instrumento utitur.",
+        "translation": "The craftsman uses a tool."
+    },
+    {
+        "word": "Fundamentum",
+        "pronounce": "foon-dah-MEHN-toom",
+        "meaning": "Foundation, base",
+        "example": "Fundamentum aedificium sustinet.",
+        "translation": "The foundation supports the building."
+    },
+    {
+        "word": "Iudex",
+        "pronounce": "YOO-dehks",
+        "meaning": "Judge",
+        "example": "Iudex causam audit.",
+        "translation": "The judge hears the case."
+    },
+    {
+        "word": "Iudicium",
+        "pronounce": "yoo-DEE-kee-oom",
+        "meaning": "Trial, judgment",
+        "example": "Iudicium hodie incipit.",
+        "translation": "The trial begins today."
+    },
+    {
+        "word": "Amicus certus",
+        "pronounce": "ah-MEE-koos KEHR-toos",
+        "meaning": "A true friend",
+        "example": "Amicus certus in re incerta cernitur.",
+        "translation": "A true friend is recognized in uncertain circumstances. - Ennius"
+    },
+    {
+        "word": "Testis",
+        "pronounce": "TEHS-tis",
+        "meaning": "Witness",
+        "example": "Testis veritatem dicit.",
+        "translation": "The witness tells the truth."
+    },
+    {
+        "word": "Reus",
+        "pronounce": "REH-oos",
+        "meaning": "Defendant, accused person",
+        "example": "Reus coram iudice stat.",
+        "translation": "The defendant stands before the judge."
+    },
+    {
+        "word": "Causa",
+        "pronounce": "KOW-sah",
+        "meaning": "Cause, reason, legal case",
+        "example": "Orator causam defendit.",
+        "translation": "The speaker defends the case."
+    },
+    {
+        "word": "Poena",
+        "pronounce": "POI-nah",
+        "meaning": "Punishment, penalty",
+        "example": "Iudex poenam constituit.",
+        "translation": "The judge determines the punishment."
+    },
+    {
+        "word": "Crimen",
+        "pronounce": "KREE-mehn",
+        "meaning": "Accusation, charge, crime",
+        "example": "Reus crimen negat.",
+        "translation": "The defendant denies the accusation."
+    },
+    {
+        "word": "Edictum",
+        "pronounce": "eh-DEEK-toom",
+        "meaning": "Edict, official proclamation",
+        "example": "Praetor edictum proponit.",
+        "translation": "The praetor publishes an edict."
+    },
+    {
+        "word": "Rem tene",
+        "pronounce": "REHM TEH-neh",
+        "meaning": "Master the subject",
+        "example": "Rem tene, verba sequentur.",
+        "translation": "Master the subject, and the words will follow. - Traditionally attributed to Cato the Elder"
+    },
+    {
+        "word": "Decretum",
+        "pronounce": "deh-KREH-toom",
+        "meaning": "Decree, decision",
+        "example": "Senatus decretum facit.",
+        "translation": "The Senate makes a decree."
+    },
+    {
+        "word": "Foedus",
+        "pronounce": "FOI-doos",
+        "meaning": "Treaty, agreement",
+        "example": "Romani foedus cum sociis faciunt.",
+        "translation": "The Romans make a treaty with their allies."
+    },
+    {
+        "word": "Consul",
+        "pronounce": "KOHN-sool",
+        "meaning": "Consul, chief Roman magistrate",
+        "example": "Consul exercitum ducit.",
+        "translation": "The consul leads the army."
+    },
+    {
+        "word": "Praetor",
+        "pronounce": "PRAI-tor",
+        "meaning": "Praetor, Roman magistrate",
+        "example": "Praetor iudicem dat.",
+        "translation": "The praetor appoints a judge."
+    },
+    {
+        "word": "Quaestor",
+        "pronounce": "KWAI-stor",
+        "meaning": "Quaestor, financial official",
+        "example": "Quaestor pecuniam publicam administrat.",
+        "translation": "The quaestor manages public money."
+    },
+    {
+        "word": "Tribunus",
+        "pronounce": "tree-BOO-noos",
+        "meaning": "Tribune, Roman public official",
+        "example": "Tribunus plebem defendit.",
+        "translation": "The tribune defends the common people."
+    },
+    {
+        "word": "Da mi basia mille",
+        "pronounce": "DAH mee BAH-see-ah MEEL-leh",
+        "meaning": "Give me a thousand kisses",
+        "example": "Da mi basia mille, deinde centum.",
+        "translation": "Give me a thousand kisses, then a hundred. - Catullus"
+    },
+    {
+        "word": "Magistratus",
+        "pronounce": "mah-gis-TRAH-toos",
+        "meaning": "Magistrate, public official",
+        "example": "Magistratus leges observat.",
+        "translation": "The magistrate obeys the laws."
+    },
+    {
+        "word": "Orator",
+        "pronounce": "oh-RAH-tor",
+        "meaning": "Public speaker, orator",
+        "example": "Orator ad populum loquitur.",
+        "translation": "The orator speaks to the people."
+    },
+    {
+        "word": "Suffragium",
+        "pronounce": "soof-FRAH-gee-oom",
+        "meaning": "Vote, voting support",
+        "example": "Civis suffragium fert.",
+        "translation": "The citizen casts a vote."
+    },
+    {
+        "word": "Comitia",
+        "pronounce": "koh-MEE-tee-ah",
+        "meaning": "Popular assembly, elections",
+        "example": "Comitia consules creant.",
+        "translation": "The assembly elects the consuls."
+    },
+    {
+        "word": "Plebs",
+        "pronounce": "PLEHBS",
+        "meaning": "Common people, plebeians",
+        "example": "Plebs iura sua defendit.",
+        "translation": "The common people defend their rights."
+    },
+    {
+        "word": "Potestas",
+        "pronounce": "poh-TEHS-tahs",
+        "meaning": "Power, authority",
+        "example": "Consul magnam potestatem habet.",
+        "translation": "The consul has great authority."
+    },
+    {
+        "word": "Nil posse creari de nihilo",
+        "pronounce": "NEEL POHS-seh kreh-AH-ree deh NEE-hee-loh",
+        "meaning": "Nothing can be created from nothing",
+        "example": "Nil igitur fieri de nilo posse fatendumst.",
+        "translation": "Therefore, we must admit that nothing can come from nothing. - Lucretius"
+    },
+    {
+        "word": "Poeta",
+        "pronounce": "poh-EH-tah",
+        "meaning": "Poet",
+        "example": "Poeta carmen pulchrum scribit.",
+        "translation": "The poet writes a beautiful poem."
+    },
+    {
+        "word": "Carmen",
+        "pronounce": "KAR-mehn",
+        "meaning": "Poem, song, verse",
+        "example": "Puella carmen recitat.",
+        "translation": "The girl recites a poem."
+    },
+    {
+        "word": "Versus",
+        "pronounce": "WEHR-soos",
+        "meaning": "Verse, line of poetry",
+        "example": "Poeta multos versus scribit.",
+        "translation": "The poet writes many verses."
+    },
+    {
+        "word": "Poema",
+        "pronounce": "poh-EH-mah",
+        "meaning": "Poem",
+        "example": "Poema de amore narrat.",
+        "translation": "The poem tells of love."
+    },
+    {
+        "word": "Musa",
+        "pronounce": "MOO-sah",
+        "meaning": "Muse, goddess of artistic inspiration",
+        "example": "Poeta Musam invocat.",
+        "translation": "The poet invokes the Muse."
+    },
+    {
+        "word": "Papyrus",
+        "pronounce": "pah-POO-roos",
+        "meaning": "Papyrus, writing material",
+        "example": "Scriba in papyro scribit.",
+        "translation": "The scribe writes on papyrus."
+    },
+    {
+        "word": "Concordia parvae res crescunt",
+        "pronounce": "kohn-KOR-dee-ah PAR-wai REHS KREHS-koont",
+        "meaning": "Small things grow through harmony",
+        "example": "Nam concordia parvae res crescunt, discordia maxumae dilabuntur.",
+        "translation": "Through harmony small things grow; through discord even the greatest fall apart. - Sallust"
+    },
+    {
+        "word": "Stilus",
+        "pronounce": "STEE-loos",
+        "meaning": "Stylus, writing instrument",
+        "example": "Puer stilo in cera scribit.",
+        "translation": "The boy writes in wax with a stylus."
+    },
+    {
+        "word": "Tabula",
+        "pronounce": "TAH-boo-lah",
+        "meaning": "Tablet, board",
+        "example": "Magister verba in tabula scribit.",
+        "translation": "The teacher writes words on the tablet."
+    },
+    {
+        "word": "Atramentum",
+        "pronounce": "ah-trah-MEHN-toom",
+        "meaning": "Ink, black coloring",
+        "example": "Scriba atramento utitur.",
+        "translation": "The scribe uses ink."
+    },
+    {
+        "word": "Charta",
+        "pronounce": "KHAR-tah",
+        "meaning": "Paper, sheet of writing material",
+        "example": "Epistula in charta scripta est.",
+        "translation": "The letter is written on paper."
+    },
+    {
+        "word": "Volumen",
+        "pronounce": "woh-LOO-mehn",
+        "meaning": "Scroll, written volume",
+        "example": "Discipulus volumen legit.",
+        "translation": "The student reads a scroll."
+    },
+    {
+        "word": "Pagina",
+        "pronounce": "PAH-gee-nah",
+        "meaning": "Page, column of writing",
+        "example": "Pagina multas litteras continet.",
+        "translation": "The page contains many letters."
+    },
+    {
+        "word": "Historia testis temporum",
+        "pronounce": "his-TOH-ree-ah TEHS-tis TEHM-poh-room",
+        "meaning": "History is the witness of the times",
+        "example": "Historia vero testis temporum, lux veritatis, vita memoriae, magistra vitae.",
+        "translation": "History is the witness of the times, the light of truth, the life of memory, and the teacher of life. - Cicero"
+    },
+    {
+        "word": "Bibliotheca",
+        "pronounce": "bib-lee-oh-THEH-kah",
+        "meaning": "Library, collection of books",
+        "example": "Multi libri in bibliotheca sunt.",
+        "translation": "Many books are in the library."
+    },
+    {
+        "word": "Lector",
+        "pronounce": "LEHK-tor",
+        "meaning": "Reader",
+        "example": "Lector carmen recitat.",
+        "translation": "The reader recites a poem."
+    },
+    {
+        "word": "Scriba",
+        "pronounce": "SKREE-bah",
+        "meaning": "Scribe, clerk",
+        "example": "Scriba epistulam scribit.",
+        "translation": "The scribe writes a letter."
+    },
+    {
+        "word": "Verbum",
+        "pronounce": "WEHR-boom",
+        "meaning": "Word",
+        "example": "Magister verbum explicat.",
+        "translation": "The teacher explains the word."
+    },
+    {
+        "word": "Oratio",
+        "pronounce": "oh-RAH-tee-oh",
+        "meaning": "Speech, discourse",
+        "example": "Orator longam orationem habet.",
+        "translation": "The orator delivers a long speech."
+    },
+    {
+        "word": "Narratio",
+        "pronounce": "nahr-RAH-tee-oh",
+        "meaning": "Narration, account, story",
+        "example": "Narratio pueros delectat.",
+        "translation": "The story delights the boys."
+    },
+    {
+        "word": "Sunt lacrimae rerum",
+        "pronounce": "SOONT LAH-kree-mai REH-room",
+        "meaning": "There are tears for human suffering",
+        "example": "Sunt lacrimae rerum et mentem mortalia tangunt.",
+        "translation": "There are tears for suffering, and mortal troubles touch the heart. - Virgil"
+    },
+    {
+        "word": "Auctor",
+        "pronounce": "OWK-tor",
+        "meaning": "Author, originator",
+        "example": "Auctor librum novum scribit.",
+        "translation": "The author writes a new book."
+    },
+    {
+        "word": "Recito",
+        "pronounce": "REH-kee-toh",
+        "meaning": "I recite, read aloud",
+        "example": "Carmen amicis recito.",
+        "translation": "I recite a poem to my friends."
+    },
+    {
+        "word": "Ruber",
+        "pronounce": "ROO-behr",
+        "meaning": "Red",
+        "example": "Rosa rubra est.",
+        "translation": "The rose is red."
+    },
+    {
+        "word": "Albus",
+        "pronounce": "AHL-boos",
+        "meaning": "White",
+        "example": "Equus albus est.",
+        "translation": "The horse is white."
+    },
+    {
+        "word": "Niger",
+        "pronounce": "NEE-gehr",
+        "meaning": "Black",
+        "example": "Canis niger est.",
+        "translation": "The dog is black."
+    },
+    {
+        "word": "Viridis",
+        "pronounce": "WEE-ree-dis",
+        "meaning": "Green",
+        "example": "Herba viridis est.",
+        "translation": "The grass is green."
+    },
+    {
+        "word": "Flavus",
+        "pronounce": "FLAH-woos",
+        "meaning": "Golden yellow, blond",
+        "example": "Puella capillos flavos habet.",
+        "translation": "The girl has blond hair."
+    },
+    {
+        "word": "Caeruleus",
+        "pronounce": "kai-ROO-leh-oos",
+        "meaning": "Blue, sky-colored",
+        "example": "Caelum caeruleum est.",
+        "translation": "The sky is blue."
+    },
+    {
+        "word": "Purpureus",
+        "pronounce": "poor-POO-reh-oos",
+        "meaning": "Purple",
+        "example": "Senator vestem purpuream gerit.",
+        "translation": "The senator wears a purple garment."
+    },
+    {
+        "word": "Aureus",
+        "pronounce": "OW-reh-oos",
+        "meaning": "Golden, made of gold",
+        "example": "Anulus aureus est.",
+        "translation": "The ring is golden."
+    },
+    {
+        "word": "Argenteus",
+        "pronounce": "ahr-GEHN-teh-oos",
+        "meaning": "Silver, made of silver",
+        "example": "Poculum argenteum est.",
+        "translation": "The cup is made of silver."
+    },
+    {
+        "word": "Fuscus",
+        "pronounce": "FOOS-koos",
+        "meaning": "Dark, dusky, brownish",
+        "example": "Equus fuscus per campum currit.",
+        "translation": "The dark-colored horse runs through the field."
+    },
+    {
+        "word": "Altus",
+        "pronounce": "AHL-toos",
+        "meaning": "High, tall, deep",
+        "example": "Arbor alta est.",
+        "translation": "The tree is tall."
+    },
+    {
+        "word": "Longus",
+        "pronounce": "LOHN-goos",
+        "meaning": "Long",
+        "example": "Via longa est.",
+        "translation": "The road is long."
+    },
+    {
+        "word": "Brevis",
+        "pronounce": "BREH-wis",
+        "meaning": "Short, brief",
+        "example": "Epistula brevis est.",
+        "translation": "The letter is short."
+    },
+    {
+        "word": "Gravis",
+        "pronounce": "GRAH-wis",
+        "meaning": "Heavy, serious",
+        "example": "Saxum grave est.",
+        "translation": "The rock is heavy."
+    },
+    {
+        "word": "Levis",
+        "pronounce": "LEH-wis",
+        "meaning": "Light, not heavy",
+        "example": "Folium leve est.",
+        "translation": "The leaf is light."
+    },
+    {
+        "word": "Dulcis",
+        "pronounce": "DOOL-kis",
+        "meaning": "Sweet, pleasant",
+        "example": "Mel dulce est.",
+        "translation": "The honey is sweet."
+    },
+    {
+        "word": "Aequam memento",
+        "pronounce": "AI-kwahm meh-MEHN-toh",
+        "meaning": "Remember to remain balanced",
+        "example": "Aequam memento rebus in arduis servare mentem.",
+        "translation": "Remember to keep an even mind in difficult circumstances. - Horace"
+    },
+    {
+        "word": "Acer",
+        "pronounce": "AH-kehr",
+        "meaning": "Sharp, keen, fierce",
+        "example": "Gladius acer est.",
+        "translation": "The sword is sharp."
+    },
+    {
+        "word": "Celer",
+        "pronounce": "KEH-lehr",
+        "meaning": "Swift, quick",
+        "example": "Equus celer currit.",
+        "translation": "The swift horse runs."
+    },
+    {
+        "word": "Facilis",
+        "pronounce": "FAH-kee-lis",
+        "meaning": "Easy",
+        "example": "Hoc opus facile est.",
+        "translation": "This task is easy."
+    },
+    {
+        "word": "Difficilis",
+        "pronounce": "dif-FEE-kee-lis",
+        "meaning": "Difficult, hard",
+        "example": "Iter difficile est.",
+        "translation": "The journey is difficult."
+    },
+    {
+        "word": "Nox",
+        "pronounce": "NOHKS",
+        "meaning": "Night",
+        "example": "Nox tranquilla est.",
+        "translation": "The night is peaceful."
+    },
+    {
+        "word": "Aurora",
+        "pronounce": "ow-ROH-rah",
+        "meaning": "Dawn",
+        "example": "Aurora novum diem nuntiat.",
+        "translation": "Dawn announces a new day."
+    },
+    {
+        "word": "Nobilitas sola est atque unica virtus",
+        "pronounce": "noh-BEE-lee-tahs SOH-lah ehst AHT-kweh OO-nee-kah WEER-toos",
+        "meaning": "Virtue is the only true nobility",
+        "example": "Tota licet veteres exornent undique cerae atria, nobilitas sola est atque unica virtus.",
+        "translation": "Though ancestral portraits may decorate the halls on every side, virtue alone is true nobility. - Juvenal"
+    },
+    {
+        "word": "Umbra",
+        "pronounce": "OOM-brah",
+        "meaning": "Shadow, shade",
+        "example": "Arbor umbram praebet.",
+        "translation": "The tree provides shade."
+    },
+    {
+        "word": "Somnus",
+        "pronounce": "SOHM-noos",
+        "meaning": "Sleep",
+        "example": "Somnus corpus reficit.",
+        "translation": "Sleep restores the body."
+    },
+    {
+        "word": "Somnium",
+        "pronounce": "SOHM-nee-oom",
+        "meaning": "Dream",
+        "example": "Puer somnium mirum videt.",
+        "translation": "The boy sees a strange dream."
+    },
+    {
+        "word": "Vox",
+        "pronounce": "WOHKS",
+        "meaning": "Voice",
+        "example": "Vocem amici audio.",
+        "translation": "I hear my friend's voice."
+    },
+    {
+        "word": "Nomen",
+        "pronounce": "NOH-mehn",
+        "meaning": "Name",
+        "example": "Nomen tuum scio.",
+        "translation": "I know your name."
+    },
+    {
+        "word": "Quaero",
+        "pronounce": "KWAI-roh",
+        "meaning": "I seek, I ask",
+        "example": "Veritatem quaero.",
+        "translation": "I seek the truth."
+    },
+    {
+        "word": "Navita de ventis",
+        "pronounce": "NAH-wee-tah deh WEHN-tees",
+        "meaning": "The sailor speaks of winds",
+        "example": "Navita de ventis, de tauris narrat arator, enumerat miles vulnera, pastor ovis.",
+        "translation": "The sailor speaks of winds, the farmer of bulls, the soldier counts his wounds, and the shepherd his sheep. - Propertius"
+    },
+    {
+        "word": "Disco",
+        "pronounce": "DEES-koh",
+        "meaning": "I learn",
+        "example": "Linguam Latinam disco.",
+        "translation": "I am learning Latin."
+    },
+    {
+        "word": "Invenio",
+        "pronounce": "een-WEH-nee-oh",
+        "meaning": "I find, I discover",
+        "example": "Librum in bibliotheca invenio.",
+        "translation": "I find a book in the library."
+    },
+    {
+        "word": "Accipio",
+        "pronounce": "ahk-KEE-pee-oh",
+        "meaning": "I receive, I accept",
+        "example": "Donum ab amico accipio.",
+        "translation": "I receive a gift from a friend."
+    },
+    {
+        "word": "Mitto",
+        "pronounce": "MEET-toh",
+        "meaning": "I send",
+        "example": "Epistulam amico mitto.",
+        "translation": "I send a letter to a friend."
+    },
+    {
+        "word": "Teneo",
+        "pronounce": "TEH-neh-oh",
+        "meaning": "I hold, I keep",
+        "example": "Librum in manu teneo.",
+        "translation": "I hold a book in my hand."
+    },
+    {
+        "word": "Tango",
+        "pronounce": "TAHN-goh",
+        "meaning": "I touch",
+        "example": "Aquam manu tango.",
+        "translation": "I touch the water with my hand."
+    },
+    {
+        "word": "Quod fecit, quisque tuetur opus",
+        "pronounce": "KWOHD FEH-kit KWEES-kweh too-EH-toor OH-poos",
+        "meaning": "Everyone protects what they have created",
+        "example": "Quod fecit, quisque tuetur opus.",
+        "translation": "Everyone protects the work they have made. - Ovid"
+    },
+    {
+        "word": "Intellego",
+        "pronounce": "een-tehl-LEH-goh",
+        "meaning": "I understand",
+        "example": "Verba magistri intellego.",
+        "translation": "I understand the teacher's words."
+    },
+    {
+        "word": "Semper te amabo",
+        "pronounce": "SEHM-pehr teh ah-MAH-boh",
+        "meaning": "I will always love you",
+        "example": "Hic annus finitur, sed semper te amabo.",
+        "translation": "This year comes to an end, but I will always love you. - Brendon"
     }
 ]
