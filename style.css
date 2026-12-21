@@ -22,8 +22,8 @@ body {
     padding: 2rem;
     margin: 2rem auto;
     /*background-color: rgb(var(--color-ivory));*/
-    /*background-color: rgb(var(--color-ivory));*/
-    background-image: url("images/papyrus.webp");
+    background-color: rgb(var(--color-ivory));
+    background-image: url("images/papyrus-2.webp");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
