@@ -14,6 +14,10 @@ body {
     background-color: rgb(var(--color-ivory));
     color: rgb(var(--color-charcoal));
     font-family: Georgia, serif;
+    background-image: url("images/papyrus-2.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .latin-word {
@@ -21,13 +25,11 @@ body {
     max-width: 500px;
     padding: 2rem;
     margin: 2rem auto;
-    /*background-color: rgb(var(--color-ivory));*/
-    background-color: rgb(var(--color-ivory));
-    background-image: url("images/papyrus-2.webp");
+    background-color: transparent /*rgb(var(--color-ivory));*/
+    /*background-image: url("images/papyrus-2.webp");
     background-position: center;
     background-size: cover;
-    background-repeat: no-repeat;
-    /*border: 1px solid rgb(var(--color-burgundy));*/
+    background-repeat: no-repeat;*/
     box-sizing: border-box;
 }
 
