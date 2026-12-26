@@ -1,7 +1,7 @@
 
 :root {
     /*Colors*/
-    --color-creme: 245, 240 230;
+    --color-creme: 245, 240, 230;
     --color-ivory: 250, 245, 232;
     --color-parchment: 255, 253, 248;
     --color-charcoal: 44, 41, 38;
@@ -14,10 +14,6 @@ body {
     background-color: rgb(var(--color-ivory));
     color: rgb(var(--color-charcoal));
     font-family: Georgia, serif;
-    background-image: url("images/papyrus-2.webp");
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
 }
 
 .latin-word {
@@ -25,18 +21,19 @@ body {
     max-width: 500px;
     padding: 2rem;
     margin: 2rem auto;
-    background-color: transparent /*rgb(var(--color-ivory));*/
-    /*background-image: url("images/papyrus-2.webp");
+    box-sizing: border-box;
+    background-color: rgb(var(--color-ivory));
+    background-image: url("images/papyrus-2.webp");
     background-position: center;
     background-size: cover;
-    background-repeat: no-repeat;*/
-    box-sizing: border-box;
+    background-repeat: no-repeat;
+    aspect-ratio: 1/1;
 }
 
 .latin-word__title {
     font-size: 2rem;
     font-weight: 700;
-    color: rgb(var(--color-burgurdy));
+    color: rgb(var(--color-burgundy));
     text-align: center;
     margin: 0 0 1.5rem;
 }
