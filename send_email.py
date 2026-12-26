@@ -13,11 +13,11 @@ start_date = date(2026, 12, 25)
 
 days_passed = (today - start_date).days
 
-# UNQUOTE THIS ON CHRISTMAS EVE OR WHEN EVERYTHING IS READY
-#Christmas SafeGuard - Won't run until Christmas Day
-# if days_passed < 0 and os.environ.get("GITHUB_EVENT_NAME") == "schedule" :
-#    print("Christmas hasn't arrived. Skipping sceduled email.")
-#    raise SystemExit(0)
+
+
+if days_passed < 0 and os.environ.get("GITHUB_EVENT_NAME") == "schedule" :
+    print("Christmas hasn't arrived. Skipping sceduled email.")
+    raise SystemExit(0)
 
 word_index = max(0, days_passed) % len(words)
 
@@ -25,7 +25,7 @@ current_word = words[word_index]
 
 
 sender_email = os.environ.get("GMAIL_ADDRESS")
-#Change recipient to kalenes E-mail in GITHUB Secrets
+
 recipient_email = os.environ.get("RECIPIENT_EMAIL")
 gmail_password = os.environ.get("GMAIL_APP_PASSWORD")
 message = EmailMessage()
